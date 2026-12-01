@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Mi primera publicación (encuestas) - Mi Blog</title>
+	<!-- Tailwind CSS v4 -->
+	<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<!-- bg-gray-100 en luz y dark:bg-gray-950 en oscuro -->
+
+<body class="bg-gray-100 dark:bg-gray-950 text-gray-800 dark:text-gray-200 antialiased transition-colors duration-300">
+
+	<!-- Navegación básica -->
+	<nav
+		class="bg-gray-900 dark:bg-gray-900/50 dark:backdrop-blur-md text-white mb-12 shadow-md border-b dark:border-gray-800/50">
+		<div class="container mx-auto px-4 py-4 flex justify-between items-center">
+			<a class="text-xl font-bold tracking-tight" href="blog-tailwindcss.html">Mi Blog</a>
+			<a class="border border-white/30 hover:border-white text-white/80 hover:text-white text-sm px-3 py-1.5 rounded transition"
+				href="blog-tailwindcss.html">
+				← Volver al inicio
+			</a>
+		</div>
+	</nav>
+
+	<!-- Contenedor Principal -->
+	<main class="container mx-auto px-4 mb-12">
+		<div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+
+			<!-- Columna Principal: Contenido Ampliado -->
+			<div class="lg:col-span-2">
+				<!-- bg-white / dark:bg-gray-900 -->
+				<article
+					class="bg-white dark:bg-gray-900 rounded-xl shadow-sm border border-gray-200 dark:border-gray-800 overflow-hidden transition-colors duration-300">
+
+					<!-- Imagen de cabecera -->
+					<img src="images/blog-banner.png"
+						class="w-full h-64 md:h-96 object-cover opacity-90 dark:opacity-80 transition-opacity"
+						alt="Banner de la publicación">
+
+					<div class="p-6 md:p-10">
+						<!-- Título Principal -->
+						<h1
+							class="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white tracking-tight mb-4">
+							Resultados de la encuesta
+						</h1>
+
+						<!-- Metadatos del Post -->
+						<div
+							class="flex flex-wrap items-center gap-2 text-sm text-gray-500 dark:text-gray-400 mb-6 border-b border-gray-100 dark:border-gray-800 pb-4">
+							<span>Por <strong class="text-gray-700 dark:text-gray-300">Jair Maldonado</strong></span>
+							<span class="text-gray-300 dark:text-gray-700">•</span>
+							<time datetime="2026-11-10">Publicado el 17 de noviembre de 2026</time>
+							<span class="text-gray-300 dark:text-gray-700">•</span>
+							<span
+								class="bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-400 text-xs font-medium px-2.5 py-1 rounded-md">
+								Tailwind CSS
+							</span>
+						</div>
+
+						<!-- Contenido Ampliado (Cuerpo del Post) -->
+						<div class="text-lg text-gray-600 dark:text-gray-300 leading-relaxed mb-6 font-medium">
+							¡Hola mundo! En la ultima encuesta que pude realizar los resultados fueron los sigientes:
+						</div>
+
+						<div class="space-y-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+							<p>
+								En la encusta los resultados fueron los siguientes:
+								</p>
+								<p>
+							     1.pregunta: En la primera pregunta "¿Cuántas horas al día utilizas aproximadamente el celular?" la mayoría votó "entre 3-4 Horas"
+								 ocupando el 35.7%, luego la alternativa "de 1-2 Horas" Ocupo el 28.6% y las que faltaron ocuparon el 35.7%.
+								</p>
+								<p>
+								 2.pregunta: En la segunda pregunta "¿Para qué utilizas principalmente el celular?" la mayoría votó por "Redes sociales" ocupando
+								 el 42.9%, luego votaron por "Estudiar o hacer tareas" que ocupo el 35.7% y luego con el resto de votos fue la opción "Chatear" o
+								 cupando el 7.1%.
+								</p>
+								<p>
+								3.pregunta : En la tercera pregunta "¿Cuánto tiempo aproximadamente dedicas a estudiar fuera del horario de clases?" la mayoría 
+								quedo en un empate entre "1 a 2 horas" y "30 minutos a 1 hora" ocupando el 35.7%.Luego la opción "Menos de 30 minutos" que ocupó
+								el 14.3% y al final teniendo un porcentaje de 7.1% la opción "Más de 3 horas"
+								</p>
+
+								</h3>
+
+							<p>
+								.
+								<code
+									class="bg-gray-100 dark:bg-gray-800 text-red-600 dark:text-red-400 px-1.5 py-0.5 rounded text-sm">p-6</code>,
+								<code
+									class="bg-gray-100 dark:bg-gray-800 text-red-600 dark:text-red-400 px-1.5 py-0.5 rounded text-sm">gap-12</code>,
+								.
+							</p>
+
+							<!-- Cita textual (Blockquote) -->
+							<blockquote
+								class="border-l-4 border-blue-600 dark:border-blue-500 pl-4 my-6 text-gray-500 dark:text-gray-400 italic text-lg">
+								.
+							</blockquote>
+
+							<p>
+								.
+							</p>
+						</div>
+
+						<!-- Acciones/Compartir al final del post -->
+						<div
+							class="border-t border-gray-200 dark:border-gray-800 mt-8 pt-6 flex justify-between items-center">
+							<a href="#"
+								class="bg-blue-600 hover:bg-blue-700 dark:bg-blue-500 dark:hover:bg-blue-600 text-white font-medium text-sm px-5 py-2.5 rounded-lg shadow-sm transition">
+								💬 Comentarios (0)
+							</a>
+							<button
+								class="text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white transition"
+								onclick="alert('Enlace copiado')">
+								🔗 Compartir
+							</button>
+						</div>
+
+					</div>
+				</article>
+			</div>
+
+			<!-- Columna Lateral (Sidebar) -->
+			<div class="space-y-6">
+				<aside class="lg:sticky lg:top-8">
+
+					<!-- Widget Sobre Mí -->
+					<div
+						class="p-6 mb-6 bg-white dark:bg-gray-900 rounded-xl shadow-sm border border-gray-200 dark:border-gray-800 transition-colors duration-300">
+						<h4 class="text-lg font-bold text-gray-900 dark:text-white mb-3">Sobre el autor</h4>
+						<p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed">
+							Un espacio donde comparto mis ideas aprendiendo código HTML/CSS de forma práctica y moderna.
+						</p>
+					</div>
+
+					<!-- Widget Publicaciones Recientes -->
+					<div
+						class="p-6 bg-white dark:bg-gray-900 rounded-xl shadow-sm border border-gray-200 dark:border-gray-800 transition-colors duration-300">
+						<h4 class="text-lg font-bold text-gray-900 dark:text-white mb-4">Otras notas</h4>
+						<ul class="space-y-4">
+							<li>
+								<a href="#" class="group block">
+									<span
+										class="block font-semibold text-gray-900 dark:text-gray-200 group-hover:text-blue-600 dark:group-hover:text-blue-400 text-sm leading-snug transition-colors">
+										Entendiendo Flexbox de una vez por todas
+									</span>
+									<span class="block text-xs text-gray-400 dark:text-gray-500 mt-1">Hace 2 días</span>
+								</a>
+							</li>
+							<li>
+								<a href="#" class="group block">
+									<span
+										class="block font-semibold text-gray-900 dark:text-gray-200 group-hover:text-blue-600 dark:group-hover:text-blue-400 text-sm leading-snug transition-colors">
+										Estrategias modernas de maquetación
+									</span>
+									<span class="block text-xs text-gray-400 dark:text-gray-500 mt-1">Hace 1
+										semana</span>
+								</a>
+							</li>
+						</ul>
+					</div>
+
+				</aside>
+			</div>
+
+		</div>
+	</main>
+
+	<!-- Footer -->
+	<footer class="bg-gray-900 text-gray-400 text-center py-6 border-t border-gray-800 text-sm">
+		<div class="container mx-auto px-4">
+			&copy; 2026 Mi Blog de Código. Desarrollado con Tailwind CSS.
+		</div>
+	</footer>
+
+</body>
+
+</html>
